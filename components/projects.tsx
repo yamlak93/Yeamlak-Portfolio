@@ -27,6 +27,23 @@ const getTechIcon = (tech: string) => {
 };
 
 const projects: Project[] = [
+  
+{
+  title: 'Guzo Chenet',
+  description:
+    'A comprehensive logistics and transportation platform connecting shippers with drivers across Ethiopia. Enables seamless freight booking, real-time shipment tracking, driver management, and transportation coordination through an integrated mobile and web-based ecosystem.',
+  technologies: [
+    { name: 'Flutter', color: 'text-blue-400' },
+    { name: 'Dart', color: 'text-cyan-400' },
+    { name: 'PHP', color: 'text-purple-400' },
+    { name: 'MySQL', color: 'text-orange-400' },
+    { name: 'REST APIs', color: 'text-green-400' },
+    { name: 'Google Maps API', color: 'text-red-400' },
+  ],
+  github: 'https://github.com/yamlak93',
+  link: 'https://guzochenet.com',
+},
+
   {
     title: 'AgriLink Ethiopia',
     description:
