@@ -9,7 +9,7 @@ export default function Experience() {
     {
       school: 'Addis Ababa University School of Commerce',
       degree: 'Bachelor of Accounting and Finance',
-      period: '2022 - Present',
+      period: '2022 - June 2026',
       details: 'Pursuing degree in Accounting and Finance, gaining business fundamentals and analytical knowledge to complement technical skills.',
     },
   ];
